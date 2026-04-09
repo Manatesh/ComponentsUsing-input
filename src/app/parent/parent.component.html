@@ -1,0 +1,8 @@
+<h2>Parent Component</h2>
+
+<label>Message to Child:</label>
+<input [(ngModel)]="parentMessage" />
+
+<app-child [message]="parentMessage" (response)="handleChildEvent($event)"></app-child>
+
+<p><strong>Child says:</strong> {{ childResponse }}</p>
